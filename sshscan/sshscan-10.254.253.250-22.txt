@@ -1,0 +1,52 @@
+
+      _____ _____ _    _ _____
+     /  ___/  ___| | | /  ___|
+     \ `--.\ `--.| |_| \ `--.  ___ __ _ _ __
+      `--. \`--. |  _  |`--. \/ __/ _` | '_ \
+     /\__/ /\__/ | | | /\__/ | (_| (_| | | | |
+     \____/\____/\_| |_\____/ \___\__,_|_| |_|
+                                            evict
+                
+[*] KEX size: 1116
+[*] server cookie: 98546fd045eb24055ce88b377ee083
+    [+] Detected the following ciphers: 
+            chacha20-poly1305@openssh.com        aes256-ctr                           
+            aes128-ctr                           aes128-gcm@openssh.com               
+            aes192-ctr                           aes256-gcm@openssh.com               
+
+
+    [+] Detected the following KEX algorithms: 
+            sntrup761x25519-sha512@openssh.com   curve25519-sha                       
+
+
+    [+] Detected the following MACs: 
+            umac-64-etm@openssh.com              umac-64@openssh.com                  
+            umac-128-etm@openssh.com             umac-128@openssh.com                 
+            hmac-sha2-256-etm@openssh.com        hmac-sha2-256                        
+            hmac-sha2-512-etm@openssh.com        hmac-sha2-512                        
+            hmac-sha1-etm@openssh.com            hmac-sha1                            
+
+
+    [+] Detected the following HostKey algorithms: 
+            rsa-sha2-512                         ecdsa-sha2-nistp256                  
+            rsa-sha2-256                         ssh-ed25519                          
+
+
+    [+] Target SSH version is: SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13
+    [+] Retrieving ciphers...
+    [+] No weak ciphers detected!
+    [+] Detected the following weak KEX algorithms: 
+            sntrup761x25519-sha512@openssh.com   curve25519-sha                       
+
+
+    [+] Detected the following weak MACs: 
+            umac-64-etm@openssh.com              umac-64@openssh.com                  
+            hmac-sha1-etm@openssh.com            hmac-sha1                            
+
+
+    [+] Detected the following weak HostKey algorithms: 
+            rsa-sha2-512                         ecdsa-sha2-nistp256                  
+            rsa-sha2-256                                                              
+
+
+    [+] Compression has been enabled!
