@@ -15,7 +15,7 @@ python auto-sshscan.py -i <nmap-output.xml> -o <output-directory> -t <num-thread
 
 ## Arguments
 ```
--i, --input: Path to the Nmap XML output file
+-i, --input: Path to the Nmap XML output file or directory containing Nmap XML files
 -o, --output: Directory to store SSHScan results
 -t, --threads: Number of threads for parallel execution (default: 10)
 ```
