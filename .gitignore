@@ -5,3 +5,4 @@ out.xml
 config.yml
 sshscan.py
 sshscan/
+out/
