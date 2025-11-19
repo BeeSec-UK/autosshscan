@@ -4,3 +4,4 @@ venv
 out.xml
 config.yml
 sshscan.py
+sshscan/
