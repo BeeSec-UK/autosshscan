@@ -6,3 +6,6 @@ config.yml
 sshscan.py
 sshscan/
 out/
+# Python bytecode cache
+__pycache__/
+*.pyc
